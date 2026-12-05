@@ -308,6 +308,58 @@ dialog::backdrop{background:rgb(15 23 42/.45)}
 .tcard:not(.on) textarea,.tcard:not(.on) ul{display:none}
 .hint{font-size:12.5px;color:var(--mute);margin:8px 0 0}
 @media(max-width:560px){.tsel{grid-template-columns:minmax(0,1fr)}}
+
+/* ── 권한 전환 · 작업자 태블릿 ── */
+.rolebtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 5px;border-radius:12px;border:1px solid rgb(255 255 255/.22);background:rgb(255 255 255/.08);color:#fff;font-size:14px;font-weight:600;white-space:nowrap}
+.rolebtn:hover{background:rgb(255 255 255/.16)}
+.rolebtn .av{background:#fff;color:var(--nv);width:32px;height:32px}
+.rolebtn .t{text-align:left;line-height:1.2}.rolebtn small{display:block;font-size:11px;font-weight:400;opacity:.7}
+.rsec{margin-bottom:16px}.rsec h3{margin:0 0 8px;font-size:13px;color:var(--mute);font-weight:600}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.rtile{min-height:58px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);display:flex;align-items:center;gap:10px;padding:8px 12px;text-align:left;font-size:14px;font-weight:600}
+.rtile small{display:block;font-size:11.5px;color:var(--mute);font-weight:400}
+.rtile:hover{border-color:var(--c,var(--nvT))}
+.rtile.on{border-color:var(--nv);background:var(--nvS)}
+.rpart{font-size:12px;color:var(--c);font-weight:700;margin:10px 0 6px}
+#wk{display:none}
+body.worker .top,body.worker main,body.worker .dr,body.worker .scrim{display:none}
+body.worker #wk{display:block;min-height:100vh}
+.wk-top{background:var(--nv);color:#fff;padding:14px max(3vw,16px);display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap}
+.wk-me{display:flex;align-items:center;gap:14px}
+.wk-me .av{width:58px;height:58px;font-size:20px;background:#fff;color:var(--c)}
+.wk-me b{font-size:24px;display:block;line-height:1.15}
+.wk-me small{opacity:.78;font-size:14px}
+.wk-top .sp{flex:1}
+.wk-clock{text-align:right;font-size:14px;opacity:.85}.wk-clock b{display:block;font-size:26px;font-variant-numeric:tabular-nums;line-height:1.1}
+.wk-sw{min-height:50px;padding:0 18px;border-radius:12px;border:1px solid rgb(255 255 255/.3);background:rgb(255 255 255/.1);color:#fff;font-weight:600;font-size:15px}
+.wk-sw:hover{background:rgb(255 255 255/.18)}
+.wk-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:18px max(3vw,16px) 0;max-width:1280px;margin:0 auto}
+.wk-tabs button{min-height:88px;border-radius:16px;border:2px solid var(--line);background:var(--card);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:10px 20px;gap:4px;text-align:left;box-shadow:var(--sh)}
+.wk-tabs button span{font-size:16px;color:var(--mute);font-weight:600}
+.wk-tabs button b{font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.wk-tabs button.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 8%,var(--card))}
+.wk-tabs button.on b,.wk-tabs button.on span{color:var(--c)}
+.wk-list{max-width:1280px;margin:0 auto;padding:16px max(3vw,16px) 48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,500px),1fr));gap:14px;align-items:start}
+.wc{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--sc);border-radius:18px;padding:18px 20px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px}
+.wc-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wc-h .pt{font-size:14px;font-weight:700;color:var(--c)}
+.wc-h .sp{flex:1}
+.new{background:var(--late);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px}
+.wc h3{margin:0;font-size:24px;line-height:1.3;letter-spacing:-.01em}
+.wc .wcli{font-size:16px;color:var(--mute);font-weight:500;margin-top:-6px}
+.wc .from{font-size:15px;margin:0}
+.wc-meta{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.wc-meta b{color:var(--ink);font-weight:600}
+.big{min-height:78px;border:0;border-radius:14px;font-size:24px;font-weight:700;color:#fff;width:100%;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 4px 0 rgb(0 0 0/.18);transition:transform .08s,box-shadow .08s}
+.big:active{transform:translateY(3px);box-shadow:0 1px 0 rgb(0 0 0/.18)}
+.big.start{background:var(--r)}.big.finish{background:var(--g)}
+.big svg{width:26px;height:26px}
+.wc-sub{display:flex;gap:8px}
+.wc-sub button{flex:1;min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:16px;font-weight:600;color:var(--mute)}
+.wc-sub button:hover{color:var(--ink);border-color:var(--wL)}
+.wk-empty{grid-column:1/-1;text-align:center;padding:64px 20px;color:var(--mute);font-size:19px;background:var(--card);border-radius:18px;border:2px dashed var(--line)}
+@media (prefers-reduced-motion:reduce){.big{transition:none}}
+@media(max-width:640px){.wk-tabs{gap:8px}.wk-tabs button{min-height:72px;padding:8px 12px}.wk-tabs button b{font-size:26px}.wk-tabs button span{font-size:14px}.wc h3{font-size:20px}.big{font-size:20px;min-height:66px}.wk-clock{display:none}.wk-me .av{width:48px;height:48px}.wk-me b{font-size:20px}}
 </style>
 </head>
 <body>
@@ -315,7 +367,9 @@ dialog::backdrop{background:rgb(15 23 42/.45)}
   <div class="brand"><div class="logo"><svg class="wlogo" viewBox="0 0 64 52" aria-hidden="true"><defs><linearGradient id="wg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#012a61"/><stop offset=".55" stop-color="#0352a8"/><stop offset="1" stop-color="#0096df"/></linearGradient></defs><path d="M2 2h13.5l6.2 30.5L29 2h8.2l7.3 30.5L50.6 2H62L50.5 50H39.4L33.1 22.6 26.8 50H15.6Z" fill="url(#wg)"/></svg></div><h1><span class="word">WOOSUNG DIGITAL</span>우성디지탈 생산 ERP<small>현수막 · 간판 · 출력 작업 흐름</small></h1></div>
   <nav id="nav"><a href="#flow">전체 흐름</a><a href="#design">디자인팀</a><a href="#sign">간판팀</a><a href="#print">출력팀</a><a href="#org">조직</a></nav>
   <button class="btn pri newb" id="newBtn"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>새 주문 접수</button>
+  <button class="rolebtn" id="roleBtn" aria-haspopup="dialog"></button>
 </div></header>
+<div id="wk"></div>
 <main class="wrap">
   <section class="kpis" id="kpis"></section>
   <section class="bar" id="fbar">
@@ -351,6 +405,12 @@ dialog::backdrop{background:rgb(15 23 42/.45)}
     <p class="hint">담당자는 지정하지 않습니다. 선택한 팀의 작업함으로 넘어가고, 각 팀에서 파트별 담당자를 배정합니다.</p>
   </div>
   <div class="df"><button class="btn" value="cancel" formnovalidate>취소</button><button class="btn pri" value="ok" id="reqOk">제작 의뢰 보내기</button></div>
+</form></dialog>
+
+<dialog id="dlgRole"><form method="dialog" id="fRole">
+  <div class="dh"><h2>화면 전환 · 접속 권한</h2><p>권한에 따라 보이는 화면이 달라집니다. 작업자를 고르면 태블릿용 작업 화면이 열립니다.</p></div>
+  <div class="db" id="roleBody"></div>
+  <div class="df"><button class="btn" value="cancel">닫기</button></div>
 </form></dialog>
 
 <div class="toast" id="toast" role="status"><span id="tmsg"></span><button id="tundo">되돌리기</button></div>
@@ -404,7 +464,7 @@ function sample(){return[
 ]}
 const KEY='woosung-erp-v2';
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
-if(!S||!Array.isArray(S.orders))S={orders:sample()};
+if(!S||!Array.isArray(S.orders)){S={orders:sample()};for(const o of S.orders)if(['SO-1204','SO-1209'].includes(o.id))o.tasks.forEach(t=>{if(t.who&&t.st==0)t.at=Date.now()});for(const o of S.orders)o.tasks.forEach(t=>{if(t.st==1)t.startAt=Date.now()-36e5;if(t.st==2)t.doneAt=Date.now()-72e5})}
 const hist=[];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 function act(msg,fn){hist.push(JSON.stringify(S));if(hist.length>30)hist.shift();fn();save();render();if(msg)toast(msg)}
@@ -523,8 +583,57 @@ function scope(){
  const c={live:S.orders.filter(o=>!o.done).length,done:S.orders.filter(o=>o.done).length,all:S.orders.length};
  const L={live:'진행 중 주문',done:'완료된 주문',all:'전체 주문'},C={live:['var(--r)','var(--rB)'],done:['var(--g)','var(--gB)'],all:['var(--nvT)','var(--nvS)']};
  $('scope').innerHTML=['live','done','all'].map(k=>`<button role="tab" aria-selected="${F.sc==k}" class="${F.sc==k?'on':''}" data-sc="${k}" style="--c:${C[k][0]};--cb:${C[k][1]}">${L[k]}<b>${c[k]}</b></button>`).join('')}
+/* 권한 */
+const NAVS={admin:['flow','design','sign','print','org'],design:['design','flow'],leadS:['sign','flow'],leadP:['print','flow']};
+const RNAME={admin:'관리자',design:'디자인팀',leadS:'간판팀 팀장',leadP:'출력팀 팀장',worker:'작업자'};
+let ROLE={r:'admin'};try{ROLE=JSON.parse(sessionStorage.getItem('woosung-role'))||ROLE}catch(e){}
+const meTeam=w=>{for(const id in PART)if(PART[id].m.includes(w))return PART[id]};
+function roleBtn(){const nm=ROLE.who||RNAME[ROLE.r];$('roleBtn').innerHTML=`${av(nm.length>2&&ROLE.who?ROLE.who:RNAME[ROLE.r].slice(0,2),'')}<span class="t"><small>접속 · ${RNAME[ROLE.r]}</small>화면 전환 ▾</span>`}
+function setRole(r,who){ROLE={r,who:who||''};try{sessionStorage.setItem('woosung-role',JSON.stringify(ROLE))}catch(e){}openId=null;WK.tab=0;
+ const go=r=='worker'?'':'#'+NAVS[r][0];if(go&&location.hash!=go)location.hash=go;else render();toast(`${who?who+' · ':''}${RNAME[r]} 화면으로 전환`,true)}
+function roleDialog(){
+ const L=loadMap(),cur=(r,w)=>ROLE.r==r&&(ROLE.who||'')==(w||'')?' on':'';
+ const tile=(r,w,t,sm,c)=>`<button type="button" class="rtile${cur(r,w)}" data-role="${r}|${w||''}" style="--c:${c||'var(--nv)'}">${av(w||t.slice(0,2),'')}<span>${t}<small>${sm}</small></span></button>`;
+ $('roleBody').innerHTML=`<div class="rsec"><h3>관리 화면 (PC)</h3><div class="rgrid">${tile('admin','','관리자','전체 화면')}${ORG.D.parts[0].m.map(m=>tile('design',m,m,'디자인팀',COL.D)).join('')}${tile('leadS','','간판팀 팀장','작업 배정',COL.S)}${tile('leadP','','출력팀 팀장','작업 배정',COL.P)}</div></div>
+ ${PROD.map(k=>`<div class="rsec"><h3>${ORG[k].name} 작업자 (태블릿)</h3>${ORG[k].parts.map(p=>`<div class="rpart" style="--c:${COL[k]}">${p.name}</div><div class="rgrid">${p.m.map(m=>tile('worker',m,m,`진행·대기 ${L[m]||0}건`,COL[k])).join('')}</div>`).join('')}</div>`).join('')}`;
+ $('dlgRole').showModal()}
+$('roleBtn').onclick=roleDialog;
+$('roleBody').addEventListener('click',e=>{const b=e.target.closest('[data-role]');if(!b)return;const[r,w]=b.dataset.role.split('|');$('dlgRole').close();setRole(r,w)});
+
+/* 작업자 태블릿 화면 */
+const WK={tab:0};
+const hm=ts=>{const d=new Date(ts);return pad(d.getHours())+':'+pad(d.getMinutes())};
+function clock(){const d=new Date(),w='일월화수목금토'[d.getDay()];return`<b>${pad(d.getHours())}:${pad(d.getMinutes())}</b>${d.getMonth()+1}월 ${d.getDate()}일 (${w})`}
+function renderWorker(){
+ const me=ROLE.who,p=meTeam(me);if(!p){setRole('admin');return}
+ const k=p.team,c=COL[k];
+ const mine=S.orders.filter(o=>o.handed).flatMap(o=>o.tasks.filter(t=>t.who==me).map(t=>({o,t})));
+ const L=[mine.filter(x=>!x.o.done&&x.t.st==0).sort((a,b)=>a.o.due.localeCompare(b.o.due)),mine.filter(x=>!x.o.done&&x.t.st==1).sort((a,b)=>(a.t.startAt||0)-(b.t.startAt||0)),mine.filter(x=>x.t.st==2).sort((a,b)=>(b.t.doneAt||0)-(a.t.doneAt||0))];
+ const TAB=[['할 일',`var(--r)`],['진행 중','var(--r)'],['완료','var(--g)']];TAB[0][1]=c;
+ const ico={go:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>',ok:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+ const card=({o,t})=>{const key=`${esc(o.id)}|${t.id}`,pp=PART[t.part],isNew=t.st==0&&t.at&&Date.now()-t.at<864e5;
+  return`<article class="wc" style="--sc:var(--${['w','r','g'][t.st]});--c:${c}"><div class="wc-h"><span class="pt">${pp.name}</span>${isNew?'<span class="new">새 작업</span>':''}${typeTag(o)}<span class="sp"></span>${dueTag(o)}</div>
+  <h3>${esc(t.work)}</h3><div class="wcli">${esc(o.cli)} · ${esc(o.tit)}</div>
+  ${o.note?.[k]?`<p class="from"><b>디자인팀 전달사항</b>${esc(o.note[k])}</p>`:''}
+  <div class="wc-meta"><span>주문 <b>${esc(o.id)}</b></span>${t.startAt?`<span>시작 <b>${hm(t.startAt)}</b></span>`:''}${t.doneAt&&t.st==2?`<span>완료 <b>${hm(t.doneAt)}</b></span>`:''}</div>
+  ${t.st==0?`<button class="big start" data-set="${key}|1">${ico.go}작업 시작</button>`:t.st==1?`<button class="big finish" data-set="${key}|2">${ico.ok}작업 완료</button><div class="wc-sub"><button data-set="${key}|0">대기로 되돌리기</button></div>`:o.done?'':`<div class="wc-sub"><button data-set="${key}|1">다시 진행으로</button></div>`}</article>`};
+ const empty=['지금 배정된 할 일이 없습니다.<br>새 작업이 배정되면 여기에 나타납니다.','진행 중인 작업이 없습니다.','완료한 작업이 없습니다.'];
+ $('wk').innerHTML=`<header class="wk-top"><div class="wk-me">${av(me,k).replace('class="av"','class="av" style="--c:'+c+'"')}<div><b>${esc(me)}</b><small>${ORG[k].name} · ${pp(p)}</small></div></div><span class="sp"></span><div class="wk-clock" id="wkClock">${clock()}</div><button class="wk-sw" id="wkSw">화면 전환</button>${''}</header>
+ <div class="wk-tabs">${TAB.map(([n,col],i)=>`<button class="${WK.tab==i?'on':''}" data-wt="${i}" style="--c:${col}"><span>${n}</span><b>${L[i].length}</b></button>`).join('')}</div>
+ <div class="wk-list">${L[WK.tab].map(card).join('')||`<div class="wk-empty">${empty[WK.tab]}</div>`}</div>`}
+const pp=p=>p.name;
+$('wk').addEventListener('click',e=>{const b=e.target.closest('[data-wt]');if(b){WK.tab=+b.dataset.wt;render();return}if(e.target.closest('#wkSw'))roleDialog()});
+setInterval(()=>{const c=$('wkClock');if(c)c.innerHTML=clock()},30000);
+window.addEventListener('storage',e=>{if(e.key==KEY&&e.newValue){try{S=JSON.parse(e.newValue);render()}catch(x){}}});
 let lastView='';
 function render(){
+ roleBtn();
+ if(ROLE.r=='worker'){document.body.classList.add('worker');return renderWorker()}
+ document.body.classList.remove('worker');
+ const allow=NAVS[ROLE.r]||NAVS.admin,hv=(location.hash||'').slice(1);
+ if(!allow.includes(hv)&&hv!=''||(hv==''&&allow[0]!='flow')){location.replace('#'+allow[0]);return}
+ document.querySelectorAll('#nav a').forEach(a=>a.hidden=!allow.includes(a.getAttribute('href').slice(1)));
+ $('newBtn').hidden=!['admin','design'].includes(ROLE.r);
  kpis();
  const v=(location.hash||'#flow').slice(1),view=['flow','design','sign','print','org'].includes(v)?v:'flow';
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+view));
@@ -553,15 +662,15 @@ $('fReq').addEventListener('submit',e=>{if(e.submitter?.value!='ok')return;const
  act(`${o.cli}: ${TY(R.type).n} 제작 의뢰 → ${ks.map(k=>ORG[k].name).join(' · ')}`,()=>{o.type=R.type;o.note={};ks.forEach(k=>{o.note[k]=R.note[k].trim();tmpl(R.type,k).forEach(([p,w])=>o.tasks.push(T(p,w)))});o.ds=2;o.handed=true})});
 
 /* 공통 동작 */
-function setSt(k){const[oid,tid,n]=k.split('|'),o=ord(oid),t=o.tasks.find(x=>x.id==tid);if(t.st==+n)return;act(`${t.who} · ${t.work} → ${ST[n]}`,()=>{t.st=+n})}
-function autoAssign(o,k){const L=loadMap();let n=0;for(const t of o.tasks)if(team(t)==k&&!t.who){const m=PART[t.part].m.slice().sort((a,b)=>(L[a]||0)-(L[b]||0))[0];t.who=m;L[m]=(L[m]||0)+1;n++}return n}
+function setSt(k){const[oid,tid,n]=k.split('|'),o=ord(oid),t=o.tasks.find(x=>x.id==tid);if(t.st==+n)return;const msg=ROLE.r=='worker'?(+n==1?`작업 시작 · ${t.work}`:+n==2?`작업 완료 · ${t.work}`:`대기로 돌림 · ${t.work}`):`${t.who} · ${t.work} → ${ST[n]}`;act(msg,()=>{t.st=+n;if(+n==1)t.startAt=Date.now();if(+n==2)t.doneAt=Date.now()})}
+function autoAssign(o,k){const L=loadMap();let n=0;for(const t of o.tasks)if(team(t)==k&&!t.who){const m=PART[t.part].m.slice().sort((a,b)=>(L[a]||0)-(L[b]||0))[0];t.who=m;t.at=Date.now();L[m]=(L[m]||0)+1;n++}return n}
 const closeDr=()=>{openId=null;drawer()};
 document.addEventListener('click',e=>{
  const g=e.target;let b;
  if(g.closest('dialog'))return;
  if(b=g.closest('[data-set]'))return setSt(b.dataset.set);
  if(b=g.closest('[data-as]')){const[oid,tid,m]=b.dataset.as.split('|'),o=ord(oid),t=o.tasks.find(x=>x.id==tid),k=team(t);const nm=t.who==m?'':m;
-  return act(nm?`${PART[t.part].name} → ${m} 배정`:'배정을 취소했습니다',()=>{t.who=nm;t.st=0;if(nm&&!o.tasks.some(x=>team(x)==k&&!x.who))setTimeout(()=>toast(`${o.cli} ${ORG[k].name} 배정 완료 → 작업 현황으로 이동`),900)})}
+  return act(nm?`${PART[t.part].name} → ${m} 배정`:'배정을 취소했습니다',()=>{t.who=nm;t.st=0;t.at=Date.now();if(nm&&!o.tasks.some(x=>team(x)==k&&!x.who))setTimeout(()=>toast(`${o.cli} ${ORG[k].name} 배정 완료 → 작업 현황으로 이동`),900)})}
  if(b=g.closest('[data-auto]')){const[oid,k]=b.dataset.auto.split('|'),o=ord(oid);return act(`${o.cli} 자동 배정 완료`,()=>autoAssign(o,k))}
  if(b=g.closest('[data-autoall]')){const k=b.dataset.autoall;let n=0;return act('',()=>{for(const o of live().filter(o=>o.handed))n+=autoAssign(o,k);setTimeout(()=>toast(`${ORG[k].name} ${n}개 파트 자동 배정 완료`),0)})}
  if(b=g.closest('[data-trm]')){const[oid,tid]=b.dataset.trm.split('|'),o=ord(oid);return act('파트를 뺐습니다',()=>{o.tasks=o.tasks.filter(t=>t.id!=tid)})}
@@ -579,7 +688,7 @@ document.addEventListener('click',e=>{
  if(g.closest('#reopen'))return act(`${o.cli} 다시 열림`,()=>{o.done=false});
  if(b=g.closest('#rmOrder')){if(b.dataset.sure)return act(`${o.id} 삭제됨`,()=>{S.orders=S.orders.filter(x=>x!=o);openId=null});b.dataset.sure=1;b.textContent='한 번 더 누르면 삭제됩니다'}});
 document.addEventListener('change',e=>{const g=e.target;if(g.closest('dialog'))return;
- if(g.dataset.asg!=null){const[oid,tid]=g.dataset.asg.split('|'),t=ord(oid).tasks.find(x=>x.id==tid);return act(g.value?`${t.work} → ${g.value}`:`${t.work} 미배정으로`,()=>{t.who=g.value;if(!g.value)t.st=0})}
+ if(g.dataset.asg!=null){const[oid,tid]=g.dataset.asg.split('|'),t=ord(oid).tasks.find(x=>x.id==tid);return act(g.value?`${t.work} → ${g.value}`:`${t.work} 미배정으로`,()=>{t.who=g.value;t.at=Date.now();if(!g.value)t.st=0})}
  if(g.dataset.tw){const[oid,tid]=g.dataset.tw.split('|'),t=ord(oid).tasks.find(x=>x.id==tid);return act('작업 내용 수정',()=>{t.work=g.value.trim()||PART[t.part].name})}
  if(g.dataset.addp!=null&&g.value){const o=ord(g.dataset.addp),p=g.value;return act(`${PART[p].name} 파트 추가`,()=>{o.tasks.push(T(p,PART[p].name))})}
  if(g.dataset.des){const o=ord(g.dataset.des);return act(`디자인 담당 → ${g.value}`,()=>{o.des=g.value})}
