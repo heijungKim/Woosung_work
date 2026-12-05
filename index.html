@@ -217,17 +217,108 @@ dialog::backdrop{background:rgb(15 23 42/.45)}
 .note{color:var(--mute);font-size:13px}
 @media(max-width:700px){.top{position:static}nav{margin-left:0;order:3;width:100%}nav a{flex:1;text-align:center;padding-inline:6px}.top .newb{margin-left:auto;padding:0 12px}.brand h1 small{display:none}.scope button{padding:0 10px;font-size:14px}.mx td:first-child,.mx th:first-child{width:150px;min-width:150px}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:12px 14px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;align-items:center;gap:12px;border:0;padding:4px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px}}
+
+.bar[hidden]{display:none}
+/* ── 팀 작업함 · 디자인 · 제작 의뢰 ── */
+.pill.un{color:var(--nvT);background:var(--nvS);border-style:dashed;border-color:color-mix(in srgb,var(--nvT) 45%,transparent)}.pill.un::before{background:none;border:1.5px dashed var(--nvT);width:5px;height:5px}
+.type{font-size:12px;font-weight:600;color:var(--nvT);background:var(--nvS);border-radius:6px;padding:1px 8px;white-space:nowrap}
+.thead{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 20px;margin:4px 0 18px}
+.thead h2{margin:0;font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em;line-height:1.15;display:flex;align-items:center;gap:10px}
+.thead h2 i{width:12px;height:28px;border-radius:3px;background:var(--c)}
+.thead p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.thead .sp{flex:1}
+.sec-h{display:flex;align-items:center;gap:10px;margin:26px 0 12px;font-size:16px;font-weight:700}
+.sec-h:first-of-type{margin-top:0}
+.sec-h b{font-size:12px;padding:1px 9px;border-radius:999px;background:var(--c,var(--nvS));color:#fff}
+.sec-h small{font-weight:400;color:var(--mute);font-size:13px}
+.ibgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:14px}
+.ib{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column;border-top:4px solid var(--c)}
+.ib>header{padding:14px 16px 10px;cursor:pointer}
+.ib>header h3{margin:4px 0 0;font-size:17px;letter-spacing:-.01em}
+.from{margin:10px 0 0;padding:9px 12px;background:var(--nvS);border-radius:10px;font-size:13px;line-height:1.5}
+.from b{display:block;font-size:11.5px;color:var(--nvT);margin-bottom:2px}
+.tline{padding:10px 16px;border-top:1px solid var(--line)}
+.tline.ok{background:color-mix(in srgb,var(--g) 5%,var(--card))}
+.tl-h{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.tl-h b{font-size:12px;color:var(--c);font-weight:700;white-space:nowrap;flex:none}
+.tl-h input{flex:1;min-height:34px;border:1px solid transparent;border-radius:8px;padding:0 8px;background:var(--soft);font-size:14px;font-weight:500}
+.tl-h input:hover{border-color:var(--line)}
+.tl-h input:focus{border-color:var(--nvT);outline:none;background:var(--card)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.mchip{min-height:38px;padding:0 12px 0 6px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:7px;transition:background .12s,border-color .12s}
+.mchip:hover{border-color:var(--c);background:color-mix(in srgb,var(--c) 7%,var(--card))}
+.mchip .av{width:26px;height:26px;font-size:12px}
+.mchip small{font-size:11px;color:var(--mute);font-weight:500}
+.mchip.on{background:var(--c);border-color:var(--c);color:#fff}
+.mchip.on small{color:rgb(255 255 255/.8)}
+.mchip.on .av{background:rgb(255 255 255/.22);color:#fff}
+.av{width:30px;height:30px;border-radius:50%;display:inline-grid;place-items:center;background:color-mix(in srgb,var(--c,var(--nv)) 14%,var(--card));color:var(--c,var(--nvT));font-size:13px;font-weight:700;flex:none}
+.ib>footer{margin-top:auto;padding:10px 16px;border-top:1px solid var(--line);background:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ib>footer .sp{flex:1}
+.ib>footer select{min-height:34px;border:1px dashed var(--wL);border-radius:8px;background:var(--card);font-size:13px;padding:0 8px;color:var(--mute)}
+.cnt{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.mf{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.kb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.kcol{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:120px}
+.kcol>h4{margin:2px 4px 10px;display:flex;align-items:center;justify-content:space-between;font-size:14px}
+.kcol>h4 b{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.kc{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sc);border-radius:10px;padding:10px 12px;margin-bottom:8px;box-shadow:var(--sh)}
+.kc-t{font-weight:600;font-size:14px;line-height:1.4}
+.kc-m{font-size:12px;color:var(--mute);margin:3px 0 8px}
+.kc-m a{color:var(--nvT);font-weight:600;text-decoration:none}
+.kc-f{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
+.kc-f .sp{flex:1}
+.kc-a{display:flex;gap:6px;margin-top:10px;align-items:center}
+.kc-a .sel{flex:1;min-height:34px;font-size:13px}
+.btn.go{background:var(--g);border-color:var(--g);color:#fff}.btn.go:hover{opacity:.9}
+.btn.st{background:var(--r);border-color:var(--r);color:#fff}.btn.st:hover{opacity:.9}
+.kempty{font-size:13px;color:var(--mute);text-align:center;padding:18px 0}
+@media(max-width:860px){.kb{grid-template-columns:minmax(0,1fr)}}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.dc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--d);border-radius:14px;box-shadow:var(--sh);padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.dc h3{margin:2px 0 0;font-size:17px;cursor:pointer}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.mini div{font-size:12px;text-align:center;padding-top:6px;border-top:4px solid var(--wB);color:var(--mute)}
+.mini .done{border-color:var(--nvT);color:var(--nvT)}.mini .now{border-color:var(--d);color:var(--ink);font-weight:700}
+.dc .memo{font-size:13px;color:var(--mute);background:var(--soft);border-radius:8px;padding:8px 10px;margin:0}
+.dc .row{margin-top:auto}
+.sent{display:grid;gap:8px}
+.sent .card{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;cursor:pointer}
+.sent .card:hover{background:var(--hov)}
+.tstat{display:flex;align-items:center;gap:6px;font-size:13px;flex-wrap:wrap}
+.tstat i{width:8px;height:8px;border-radius:2px;background:var(--c)}
+@media(max-width:700px){.sent .card{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* 제작 의뢰 대화상자 */
+.lbl{font-size:13px;color:var(--mute);font-weight:600;margin:0 0 8px}
+.types{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-bottom:18px}
+.types button{min-height:62px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);text-align:left;padding:8px 12px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.types button b{font-size:14px}
+.types button span{font-size:11.5px;color:var(--mute)}
+.types button:hover{border-color:var(--nvT)}
+.types button.on{border-color:var(--nv);background:var(--nvS);box-shadow:0 0 0 3px color-mix(in srgb,var(--nv) 14%,transparent)}
+.types button.on b{color:var(--nvT)}
+.tsel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:6px}
+.tcard{border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card);cursor:pointer;display:block}
+.tcard.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 6%,var(--card))}
+.tcard>div{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.tcard input{width:18px;height:18px;accent-color:var(--c);margin:0}
+.tcard ul{margin:8px 0 0;padding:0;list-style:none;font-size:12.5px;color:var(--mute);display:grid;gap:2px}
+.tcard ul li::before{content:"· "}
+.tcard textarea{margin-top:10px;min-height:60px;font-size:14px}
+.tcard:not(.on) textarea,.tcard:not(.on) ul{display:none}
+.hint{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+@media(max-width:560px){.tsel{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <div class="brand"><div class="logo"><svg class="wlogo" viewBox="0 0 64 52" aria-hidden="true"><defs><linearGradient id="wg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#012a61"/><stop offset=".55" stop-color="#0352a8"/><stop offset="1" stop-color="#0096df"/></linearGradient></defs><path d="M2 2h13.5l6.2 30.5L29 2h8.2l7.3 30.5L50.6 2H62L50.5 50H39.4L33.1 22.6 26.8 50H15.6Z" fill="url(#wg)"/></svg></div><h1><span class="word">WOOSUNG DIGITAL</span>우성디지탈 생산 ERP<small>현수막 · 간판 · 출력 작업 흐름</small></h1></div>
-  <nav id="nav"><a href="#flow">전체 흐름</a><a href="#tasks">파트별 작업</a><a href="#org">조직·담당자</a></nav>
+  <nav id="nav"><a href="#flow">전체 흐름</a><a href="#design">디자인팀</a><a href="#sign">간판팀</a><a href="#print">출력팀</a><a href="#org">조직</a></nav>
   <button class="btn pri newb" id="newBtn"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>새 주문 접수</button>
 </div></header>
 <main class="wrap">
   <section class="kpis" id="kpis"></section>
-  <section class="bar">
+  <section class="bar" id="fbar">
     <div class="search"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input type="search" id="q" placeholder="거래처 · 품목 · 작업 검색" aria-label="검색"></div>
     <div class="seg" id="teamSeg"><button data-t="all">전체</button><button data-t="D"><i style="background:var(--d)"></i>디자인팀</button><button data-t="S"><i style="background:var(--s)"></i>간판팀</button><button data-t="P"><i style="background:var(--p)"></i>출력팀</button></div>
     <select id="who" aria-label="담당자"></select>
@@ -250,15 +341,16 @@ dialog::backdrop{background:rgb(15 23 42/.45)}
   <div class="df"><button class="btn" value="cancel" formnovalidate>취소</button><button class="btn pri" value="ok">접수하기</button></div>
 </form></dialog>
 
-<dialog id="dlgDist"><form method="dialog" id="fDist">
-  <div class="dh"><h2>원고 분배 · 작업 지시</h2><p id="distSub"></p></div>
+<dialog id="dlgReq"><form method="dialog" id="fReq">
+  <div class="dh"><h2>원고 확정 · 제작 의뢰</h2><p id="reqSub"></p></div>
   <div class="db">
-    <div class="presets" id="presets"></div>
-    <div class="dhead"><span>파트</span><span>작업 내용</span><span>담당자</span><span></span></div>
-    <div id="distRows"></div>
-    <button type="button" class="btn sm" id="addRow">+ 작업 줄 추가</button>
+    <p class="lbl">1. 제작 종류</p>
+    <div class="types" id="types"></div>
+    <p class="lbl">2. 의뢰할 팀 · 전달사항</p>
+    <div class="tsel" id="tsel"></div>
+    <p class="hint">담당자는 지정하지 않습니다. 선택한 팀의 작업함으로 넘어가고, 각 팀에서 파트별 담당자를 배정합니다.</p>
   </div>
-  <div class="df"><button class="btn" value="cancel" formnovalidate>취소</button><button class="btn pri" value="ok">분배하고 작업 지시</button></div>
+  <div class="df"><button class="btn" value="cancel" formnovalidate>취소</button><button class="btn pri" value="ok" id="reqOk">제작 의뢰 보내기</button></div>
 </form></dialog>
 
 <div class="toast" id="toast" role="status"><span id="tmsg"></span><button id="tundo">되돌리기</button></div>
@@ -266,22 +358,28 @@ dialog::backdrop{background:rgb(15 23 42/.45)}
 <script>
 {
 const ORG={
- D:{name:'디자인팀',desc:'원고 제작 · 시안 컨펌',parts:[{id:'d1',name:'원고·시안',m:['김지은','박서준','이하늘']}]},
+ D:{name:'디자인팀',desc:'원고 제작 · 시안 컨펌 · 제작 의뢰',parts:[{id:'d1',name:'원고·시안',m:['김지은','박서준','이하늘']}]},
  S:{name:'간판팀',desc:'제작 · 가공 · 시공',parts:[{id:'s1',name:'채널·LED',m:['최민호','한도윤']},{id:'s2',name:'판류·아크릴 가공',m:['오세진','윤가람']},{id:'s3',name:'도장·마감',m:['장태희']},{id:'s4',name:'시공·설치',m:['서보람','문지호']}]},
  P:{name:'출력팀',desc:'출력 · 후가공 · 배송',parts:[{id:'p1',name:'현수막 출력',m:['배수아','임현우']},{id:'p2',name:'실사·시트 출력',m:['고은채','신재원']},{id:'p3',name:'후가공',m:['류하진','홍성민']},{id:'p4',name:'포장·배송',m:['권나래']}]}
 };
 const COL={D:'var(--d)',S:'var(--s)',P:'var(--p)'};
+const HASH={S:'sign',P:'print'};
 const PART={};for(const t in ORG)for(const p of ORG[t].parts)PART[p.id]={...p,team:t};
 const PROD=['S','P'];const PIDS=PROD.flatMap(t=>ORG[t].parts.map(p=>p.id));
-const STAGES=['접수','원고 제작','시안 컨펌','파트 제작','검수·출고','완료'];
+const STAGES=['접수','원고 제작','시안 컨펌','팀 배정','파트 제작','검수·출고','완료'];
 const ST=['대기','진행','완료'];
-const PRESETS=[
- {n:'현수막 세트',r:[['p1','현수막 출력'],['p3','열재단 · 아일렛'],['p4','배송']]},
- {n:'채널간판 세트',r:[['s1','채널 글자 제작 (LED 포함)'],['s2','갈바 후렘 제작'],['s3','후렘 도장'],['s4','현장 설치']]},
- {n:'판류간판',r:[['p2','실사 출력 · 라미네이팅'],['s2','판류 재단 · 부착'],['s4','현장 설치']]},
- {n:'실내 아크릴',r:[['s2','아크릴 레이저 커팅'],['p2','UV 출력'],['s4','벽면 부착']]},
- {n:'X배너·시트',r:[['p2','실사 출력'],['p3','재단 · 거치대 조립'],['p4','배송']]}
+const TYPES=[
+ {id:'banner',n:'현수막',d:'출력 → 후가공 → 배송',P:[['p1','현수막 출력'],['p3','열재단 · 아일렛'],['p4','포장 · 배송']]},
+ {id:'channel',n:'채널간판',d:'채널 · 후렘 · 도장 · 설치',S:[['s1','채널 글자 제작 (LED)'],['s2','갈바 후렘 제작'],['s3','후렘 도장'],['s4','현장 설치']]},
+ {id:'panel',n:'판류간판',d:'실사 출력 + 판류 제작',S:[['s2','판류 재단 · 부착'],['s4','현장 설치']],P:[['p2','실사 출력 · 라미네이팅']]},
+ {id:'acrylic',n:'실내 아크릴 사인',d:'커팅 · UV 출력 · 부착',S:[['s2','아크릴 레이저 커팅'],['s3','측면 도장'],['s4','벽면 부착']],P:[['p2','UV 출력']]},
+ {id:'protrude',n:'돌출 · LED간판',d:'채널 · 도장 · 설치',S:[['s1','돌출 채널 (LED)'],['s3','프레임 도장'],['s4','돌출 설치']]},
+ {id:'xbanner',n:'X배너 · 시트',d:'실사 출력 · 재단 · 배송',P:[['p2','실사 출력'],['p3','재단 · 거치대 조립'],['p4','포장 · 배송']]},
+ {id:'etc',n:'기타',d:'팀만 선택, 파트는 팀에서 구성',}
 ];
+const DEF={S:[['s2','간판 제작']],P:[['p2','출력']]};
+const TY=id=>TYPES.find(t=>t.id==id)||TYPES[TYPES.length-1];
+const tmpl=(type,k)=>{const t=TY(type);return t[k]&&t[k].length?t[k]:DEF[k]};
 const pad=n=>String(n).padStart(2,'0');
 const fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
@@ -290,178 +388,212 @@ const parse=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const dday=s=>Math.round((parse(s)-today())/864e5);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let uid=Date.now()%100000;const nid=()=>'t'+(uid++);
-const T=(part,work,who,st)=>({id:nid(),part,work,who,st});
+const T=(part,work,who,st)=>({id:nid(),part,work,who:who||'',st:st||0});
 function sample(){return[
- {id:'SO-1201',cli:'바른치과',tit:'외부 채널간판 + 유리 시트',due:plus(3),des:'김지은',ds:2,handed:true,done:false,memo:'설치일 고객과 12/08 오전 확정',tasks:[T('s1','전면 채널 4자 (LED 포함)','최민호',1),T('s2','갈바 후렘 3600×900','오세진',2),T('s3','후렘 분체도장 (화이트)','장태희',0),T('s4','외벽 설치','서보람',0),T('p2','유리면 반투명 시트 2장','고은채',1)]},
- {id:'SO-1202',cli:'한빛초등학교',tit:'졸업식 현수막 5종',due:plus(1),des:'박서준',ds:2,handed:true,done:false,memo:'',tasks:[T('p1','현수막 5종 5000×900','배수아',2),T('p3','열재단 · 아일렛 4구','류하진',1),T('p4','행정실 배송','권나래',0)]},
- {id:'SO-1203',cli:'동네책방 온새미',tit:'돌출간판 + 메뉴 포스터',due:plus(6),des:'이하늘',ds:2,handed:false,done:false,memo:'시안 B안으로 컨펌 대기 중',tasks:[]},
- {id:'SO-1204',cli:'그린마트',tit:'오픈 행사 현수막 + X배너',due:plus(2),des:'김지은',ds:2,handed:true,done:false,memo:'',tasks:[T('p1','가로 현수막 3종','임현우',1),T('p2','X배너 600×1800 4장','신재원',0),T('p3','미싱 · 각목 마감','홍성민',0),T('p4','매장 배송','권나래',0)]},
- {id:'SO-1205',cli:'서울필라테스',tit:'로비 아크릴 실내 사인',due:plus(4),des:'이하늘',ds:2,handed:true,done:false,memo:'',tasks:[T('s2','아크릴 레이저 커팅 10T','윤가람',1),T('p2','UV 출력 (아크릴 전사)','신재원',2),T('s3','아크릴 측면 도장','장태희',0),T('s4','로비 벽면 부착','문지호',0)]},
- {id:'SO-1206',cli:'대성정비',tit:'판류 간판 교체',due:plus(9),des:'박서준',ds:1,handed:false,done:false,memo:'기존 간판 사이즈 실측 완료 (4200×1000)',tasks:[]},
- {id:'SO-1207',cli:'해오름교회',tit:'성탄 현수막',due:plus(5),des:'김지은',ds:0,handed:false,done:false,memo:'',tasks:[]},
- {id:'SO-1130',cli:'미소베이커리',tit:'어닝 + 가로 현수막',due:plus(-1),des:'박서준',ds:2,handed:true,done:false,memo:'검수 후 출고 대기',tasks:[T('p1','가로 현수막 1종','배수아',2),T('p3','열재단 · 아일렛','홍성민',2),T('s4','어닝 교체 시공','서보람',2)]},
- {id:'SO-1128',cli:'새솔약국',tit:'돌출 LED 간판',due:plus(-4),des:'이하늘',ds:2,handed:true,done:true,memo:'',tasks:[T('s1','돌출 채널 (LED)','한도윤',2),T('s4','돌출 설치','문지호',2)]}
+ {id:'SO-1201',cli:'바른치과',tit:'외부 채널간판 + 유리 시트',due:plus(3),des:'김지은',ds:2,handed:true,done:false,type:'channel',note:{S:'채널 4자 · 화이트 LED, 후렘 3600×900',P:'유리면 반투명 시트 2장 (900×1800)'},memo:'설치일 고객과 12/08 오전 확정',tasks:[T('s1','전면 채널 4자 (LED 포함)','최민호',1),T('s2','갈바 후렘 3600×900','오세진',2),T('s3','후렘 분체도장 (화이트)','장태희',0),T('s4','외벽 설치','서보람',0),T('p2','유리면 반투명 시트 2장','고은채',1)]},
+ {id:'SO-1202',cli:'한빛초등학교',tit:'졸업식 현수막 5종',due:plus(1),des:'박서준',ds:2,handed:true,done:false,type:'banner',note:{P:'5000×900 5종, 아일렛 4구'},memo:'',tasks:[T('p1','현수막 5종 5000×900','배수아',2),T('p3','열재단 · 아일렛 4구','류하진',1),T('p4','행정실 배송','권나래',0)]},
+ {id:'SO-1208',cli:'카페 모먼트',tit:'외부 판류간판 + 오픈 현수막',due:plus(4),des:'이하늘',ds:2,handed:true,done:false,type:'panel',note:{S:'판류 4000×800 · 기존 프레임 재사용',P:'판류용 실사 1장 + 오픈 현수막 1종 (4000×700)'},memo:'오픈일 12/10',tasks:[T('s2','판류 재단 · 부착 4000×800'),T('s4','현장 설치'),T('p2','실사 출력 · 라미네이팅'),T('p1','오픈 현수막 4000×700')]},
+ {id:'SO-1209',cli:'푸른정형외과',tit:'로비 아크릴 안내 사인',due:plus(7),des:'김지은',ds:2,handed:true,done:false,type:'acrylic',note:{S:'아크릴 10T 6장, 측면 네이비 도장',P:'UV 출력 6장'},memo:'',tasks:[T('s2','아크릴 레이저 커팅 10T 6장'),T('s3','측면 도장 (네이비)'),T('s4','벽면 부착'),T('p2','UV 출력 6장','신재원',0)]},
+ {id:'SO-1203',cli:'동네책방 온새미',tit:'돌출간판 + 메뉴 포스터',due:plus(6),des:'이하늘',ds:2,handed:false,done:false,type:'',note:{},memo:'시안 B안으로 컨펌 대기 중',tasks:[]},
+ {id:'SO-1204',cli:'그린마트',tit:'오픈 행사 현수막 + X배너',due:plus(2),des:'김지은',ds:2,handed:true,done:false,type:'xbanner',note:{P:'가로 현수막 3종 + X배너 4장'},memo:'',tasks:[T('p1','가로 현수막 3종','임현우',1),T('p2','X배너 600×1800 4장','신재원',0),T('p3','미싱 · 각목 마감','홍성민',0),T('p4','매장 배송','권나래',0)]},
+ {id:'SO-1205',cli:'서울필라테스',tit:'로비 아크릴 실내 사인',due:plus(4),des:'이하늘',ds:2,handed:true,done:false,type:'acrylic',note:{},memo:'',tasks:[T('s2','아크릴 레이저 커팅 10T','윤가람',1),T('p2','UV 출력 (아크릴 전사)','신재원',2),T('s3','아크릴 측면 도장','장태희',0),T('s4','로비 벽면 부착','문지호',0)]},
+ {id:'SO-1206',cli:'대성정비',tit:'판류 간판 교체',due:plus(9),des:'박서준',ds:1,handed:false,done:false,type:'',note:{},memo:'기존 간판 사이즈 실측 완료 (4200×1000)',tasks:[]},
+ {id:'SO-1207',cli:'해오름교회',tit:'성탄 현수막',due:plus(5),des:'김지은',ds:0,handed:false,done:false,type:'',note:{},memo:'',tasks:[]},
+ {id:'SO-1130',cli:'미소베이커리',tit:'어닝 + 가로 현수막',due:plus(-1),des:'박서준',ds:2,handed:true,done:false,type:'banner',note:{},memo:'검수 후 출고 대기',tasks:[T('p1','가로 현수막 1종','배수아',2),T('p3','열재단 · 아일렛','홍성민',2),T('s4','어닝 교체 시공','서보람',2)]},
+ {id:'SO-1128',cli:'새솔약국',tit:'돌출 LED 간판',due:plus(-4),des:'이하늘',ds:2,handed:true,done:true,type:'protrude',note:{},memo:'',tasks:[T('s1','돌출 채널 (LED)','한도윤',2),T('s4','돌출 설치','문지호',2)]}
 ]}
-const KEY='sign-erp-v1';
+const KEY='woosung-erp-v2';
 let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!Array.isArray(S.orders))S={orders:sample()};
 const hist=[];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-function act(msg,fn){hist.push(JSON.stringify(S));if(hist.length>30)hist.shift();fn();save();render();toast(msg)}
+function act(msg,fn){hist.push(JSON.stringify(S));if(hist.length>30)hist.shift();fn();save();render();if(msg)toast(msg)}
 function undo(){if(!hist.length)return;S=JSON.parse(hist.pop());save();render();toast('되돌렸습니다',true)}
 let tt;const $=id=>document.getElementById(id);
 function toast(m,noUndo){$('tmsg').textContent=m;$('tundo').style.display=noUndo||!hist.length?'none':'';$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),3200)}
-const F={q:'',t:'all',who:'',sc:'live'};let openId=null;
+const F={q:'',t:'all',who:'',sc:'live',tm:{S:'',P:''}};let openId=null;
 
-const stage=o=>o.done?5:!o.handed?o.ds:o.tasks.every(t=>t.st==2)?4:3;
+const stage=o=>o.done?6:!o.handed?o.ds:o.tasks.some(t=>!t.who)?3:o.tasks.every(t=>t.st==2)?5:4;
 const ord=id=>S.orders.find(o=>o.id==id);
+const team=t=>PART[t.part].team;
 const pill=(st,txt)=>`<span class="pill s${st}">${esc(txt??ST[st])}</span>`;
-function match(o,anyScope){
- if(!anyScope&&(F.sc=='live'&&o.done||F.sc=='done'&&!o.done))return false;
+const unPill='<span class="pill un">미배정</span>';
+const live=()=>S.orders.filter(o=>!o.done);
+function loadMap(){const L={};for(const o of live()){if(!o.handed)L[o.des]=(L[o.des]||0)+1;for(const t of o.tasks)if(t.who&&t.st<2)L[t.who]=(L[t.who]||0)+1}return L}
+function match(o){
+ if(F.sc=='live'&&o.done||F.sc=='done'&&!o.done)return false;
  const q=F.q.trim().toLowerCase();
- if(q&&!(o.cli+o.tit+o.id+o.tasks.map(t=>t.work).join()).toLowerCase().includes(q))return false;
+ if(q&&!(o.cli+o.tit+o.id+TY(o.type).n+o.tasks.map(t=>t.work).join()).toLowerCase().includes(q))return false;
  if(F.t=='D'&&o.handed)return false;
- if(F.t=='S'||F.t=='P'){if(!o.tasks.some(t=>PART[t.part].team==F.t))return false}
+ if(F.t=='S'||F.t=='P'){if(!o.tasks.some(t=>team(t)==F.t))return false}
  if(F.who&&o.des!=F.who&&!o.tasks.some(t=>t.who==F.who))return false;
  return true}
-const dueTag=o=>{const n=dday(o.due);if(o.done)return`<span class="due">${o.due.slice(5).replace('-','/')}</span>`;return n<0?`<span class="late">지연 ${-n}일</span>`:n==0?`<span class="late">오늘 마감</span>`:`<span class="due${n<=2?' soon':''}">${o.due.slice(5).replace('-','/')} · D-${n}</span>`};
+const md=s=>s.slice(5).replace('-','/');
+const dueTag=o=>{const n=dday(o.due);if(o.done)return`<span class="due">${md(o.due)}</span>`;return n<0?`<span class="late">지연 ${-n}일</span>`:n==0?`<span class="late">오늘 마감</span>`:`<span class="due${n<=2?' soon':''}">${md(o.due)} · D-${n}</span>`};
+const typeTag=o=>o.type?`<span class="type">${TY(o.type).n}</span>`:'';
+const av=(m,k)=>`<span class="av" style="--c:${COL[k]||'var(--nv)'}">${esc(m.slice(-2))}</span>`;
 
 function kpis(){
- const live=S.orders.filter(o=>!o.done),open=live.flatMap(o=>o.tasks).filter(t=>t.st<2);
- const k=[[live.length,'진행 중 주문','var(--nv)','건'],[live.filter(o=>!o.handed).length,'디자인 단계','var(--d)','건'],[open.filter(t=>PART[t.part].team=='S').length,'간판팀 열린 작업','var(--s)','건'],[open.filter(t=>PART[t.part].team=='P').length,'출력팀 열린 작업','var(--p)','건'],[live.filter(o=>stage(o)==4).length,'검수·출고 대기','var(--g)','건'],[live.filter(o=>dday(o.due)<=0).length,'오늘 마감·지연','var(--late)','건']];
- $('kpis').innerHTML=k.map(([v,l,c,u])=>`<div class="kpi" style="--c:${c}"><span>${l}</span><b>${v}<small>${u}</small></b></div>`).join('')}
+ const L=live(),open=L.flatMap(o=>o.tasks);
+ const k=[[L.length,'진행 중 주문','var(--nv)'],[L.filter(o=>!o.handed).length,'디자인 단계','var(--d)'],[open.filter(t=>!t.who).length,'팀 배정 대기 작업','var(--nvT)'],[open.filter(t=>t.who&&t.st==1).length,'진행 중 작업','var(--r)'],[L.filter(o=>stage(o)==5).length,'검수·출고 대기','var(--g)'],[L.filter(o=>dday(o.due)<=0).length,'오늘 마감·지연','var(--late)']];
+ $('kpis').innerHTML=k.map(([v,l,c])=>`<div class="kpi" style="--c:${c}"><span>${l}</span><b>${v}<small>건</small></b></div>`).join('')}
 
+/* 전체 흐름 */
 const sepCls=pid=>pid=='s1'||pid=='p1'?'sep':'';
 function cell(o,pid){
  const ts=o.tasks.filter(t=>t.part==pid);if(!ts.length)return`<td class="${sepCls(pid)}"><span class="none">—</span></td>`;
- return`<td class="${sepCls(pid)}">${ts.map(t=>`<div class="tk" title="${esc(t.work)} · ${ST[t.st]}">${pill(t.st,t.who)}<em>${esc(t.work)}</em></div>`).join('')}</td>`}
+ return`<td class="${sepCls(pid)}">${ts.map(t=>`<div class="tk" title="${esc(t.work)} · ${t.who?ST[t.st]:'미배정'}">${t.who?pill(t.st,t.who):unPill}<em>${esc(t.work)}</em></div>`).join('')}</td>`}
 function flowView(){
  const list=S.orders.filter(match).sort((a,b)=>a.done-b.done||(F.sc=='done'?b.due.localeCompare(a.due):a.due.localeCompare(b.due)));
  const head=`<tr class="grp"><th rowspan="2">주문 · 납기</th><th class="sep" style="--c:var(--d)"><span>디자인팀</span></th><th class="sep" colspan="4" style="--c:var(--s)"><span>간판팀</span></th><th class="sep" colspan="4" style="--c:var(--p)"><span>출력팀</span></th><th class="sep" style="--c:var(--g)"><span>출고</span></th></tr>
- <tr><th class="sep">원고·시안</th>${PIDS.map(p=>`<th class="${sepCls(p)}">${PART[p].name}</th>`).join('')}<th class="sep">진행률</th></tr>`;
- const rows=list.map(o=>{const s=stage(o),dn=o.tasks.filter(t=>t.st==2).length,pc=o.tasks.length?Math.round(dn/o.tasks.length*100):0;
-  const dcell=o.handed?`<div class="tk">${pill(2,o.des)}<em>원고 넘김</em></div>`:`<div class="tk"><span class="pill sd">${esc(o.des)}</span><em>${STAGES[s]}</em></div>`;
-  const out=o.done?pill(2,'완료'):s==4?`<span class="pill s1">출고 대기</span>`:o.handed?`<span class="oid">${dn} / ${o.tasks.length} 완료</span><div class="prog"><i style="width:${pc}%"></i></div>`:'<span class="none">—</span>';
+ <tr><th class="sep">원고 · 제작 종류</th>${PIDS.map(p=>`<th class="${sepCls(p)}">${PART[p].name}</th>`).join('')}<th class="sep">진행률</th></tr>`;
+ const rows=list.map(o=>{const s=stage(o),dn=o.tasks.filter(t=>t.st==2&&t.who).length,pc=o.tasks.length?Math.round(dn/o.tasks.length*100):0;
+  const dcell=o.handed?`<div class="tk">${pill(2,o.des)}<em>${TY(o.type).n} · 의뢰 완료</em></div>`:`<div class="tk"><span class="pill sd">${esc(o.des)}</span><em>${STAGES[s]}</em></div>`;
+  const out=o.done?pill(2,'완료'):s==5?`<span class="pill s1">출고 대기</span>`:s==3?unPill.replace('미배정','팀 배정 대기'):o.handed?`<span class="oid">${dn} / ${o.tasks.length} 완료</span><div class="prog"><i style="width:${pc}%"></i></div>`:'<span class="none">—</span>';
   return`<tr data-o="${esc(o.id)}"><td><div class="oline"><span class="oid">${esc(o.id)}</span>${dueTag(o)}</div><span class="cli">${esc(o.cli)}</span><span class="tit">${esc(o.tit)}</span></td><td class="sep">${dcell}</td>${PIDS.map(p=>cell(o,p)).join('')}<td class="sep">${out}</td></tr>`}).join('');
  return`<div class="card"><div class="scroll"><table class="mx"><thead>${head}</thead><tbody>${rows}</tbody></table></div>${list.length?'':'<p class="empty">조건에 맞는 주문이 없습니다.</p>'}</div>
- <div class="legend">${pill(0,'대기')}${pill(1,'진행')}${pill(2,'완료')}<span class="pill sd">디자인 작업 중</span><span class="sp"></span><span>행을 누르면 주문 흐름과 담당자 지정 화면이 열립니다 · 예시 데이터, 이 브라우저에 저장</span></div>`}
+ <div class="legend">${unPill}${pill(0,'대기')}${pill(1,'진행')}${pill(2,'완료')}<span class="pill sd">디자인 작업 중</span><span class="sp"></span><span>행을 누르면 주문 상세가 열립니다 · 예시 데이터, 이 브라우저에 저장</span></div>`}
 
-function stSeg(o,t){return`<div class="st3" role="group" aria-label="상태">${ST.map((n,i)=>`<button type="button" class="s${i}${t.st==i?' on':''}" data-set="${esc(o.id)}|${t.id}|${i}" aria-pressed="${t.st==i}">${n}</button>`).join('')}</div>`}
+/* 디자인팀 */
+function designView(){
+ const L=live().sort((a,b)=>a.due.localeCompare(b.due)),work=L.filter(o=>!o.handed),sent=L.filter(o=>o.handed);
+ const opts=v=>ORG.D.parts[0].m.map(m=>`<option${m==v?' selected':''}>${m}</option>`).join('');
+ const card=o=>`<article class="dc"><div class="oline"><span class="oid">${esc(o.id)}</span>${dueTag(o)}</div><h3 data-open="${esc(o.id)}">${esc(o.cli)}</h3><div class="tit" style="margin-top:-8px">${esc(o.tit)}</div>
+  <div class="mini">${STAGES.slice(0,3).map((n,i)=>`<div class="${i<o.ds?'done':i==o.ds?'now':''}">${n}</div>`).join('')}</div>
+  ${o.memo?`<p class="memo">${esc(o.memo)}</p>`:''}
+  <div class="row"><select class="sel" data-des="${esc(o.id)}" aria-label="디자인 담당">${opts(o.des)}</select><span class="sp" style="flex:1"></span>${o.ds>0?`<button class="btn sm" data-ds="${esc(o.id)}|${o.ds-1}">이전</button>`:''}${o.ds==0?`<button class="btn sm pri" data-ds="${esc(o.id)}|1">원고 제작 시작</button>`:o.ds==1?`<button class="btn sm pri" data-ds="${esc(o.id)}|2">시안 컨펌 요청</button>`:`<button class="btn sm pri" data-req="${esc(o.id)}">원고 확정 · 제작 의뢰</button>`}</div></article>`;
+ const tstat=(o,k)=>{const ts=o.tasks.filter(t=>team(t)==k);if(!ts.length)return'<span class="none">—</span>';const un=ts.filter(t=>!t.who).length,dn=ts.filter(t=>t.st==2).length;return`<span class="tstat" style="--c:${COL[k]}"><i></i>${ORG[k].name} ${un?unPill.replace('미배정',`배정 대기 ${un}`):dn==ts.length?pill(2,'완료'):pill(1,`${dn}/${ts.length}`)}</span>`};
+ return`<div class="thead" style="--c:var(--d)"><div><h2><i></i>디자인팀 작업</h2><p>원고를 만들고 컨펌이 끝나면 제작 종류와 의뢰할 팀만 정해서 넘깁니다. 담당자 배정은 각 팀에서 합니다.</p></div></div>
+ <div class="sec-h" style="--c:var(--d)">원고 진행 중 <b>${work.length}</b></div>
+ ${work.length?`<div class="dgrid">${work.map(card).join('')}</div>`:'<p class="empty">진행 중인 원고가 없습니다.</p>'}
+ <div class="sec-h" style="--c:var(--nv)">의뢰 보낸 주문 <b>${sent.length}</b><small>팀 배정 · 제작 현황</small></div>
+ <div class="sent">${sent.map(o=>`<div class="card" data-open="${esc(o.id)}"><div><div class="oline"><span class="oid">${esc(o.id)}</span>${dueTag(o)}${typeTag(o)}</div><b>${esc(o.cli)}</b> <span class="tit">${esc(o.tit)}</span></div>${tstat(o,'S')}${tstat(o,'P')}<span class="oid">${STAGES[stage(o)]}</span></div>`).join('')}</div>`}
 
-function tasksView(){
- const rows=[];
- for(const o of S.orders)if(!(F.sc=='live'&&o.done)&&match(o,true))for(const t of o.tasks){
-  const p=PART[t.part];if((F.t=='S'||F.t=='P')&&p.team!=F.t)continue;if(F.t=='D')continue;if(F.who&&t.who!=F.who)continue;if(F.sc=='live'&&t.st==2||F.sc=='done'&&t.st<2)continue;
-  rows.push({o,t,p})}
- rows.sort((a,b)=>(a.t.st==1?-1:a.t.st)-(b.t.st==1?-1:b.t.st)||a.o.due.localeCompare(b.o.due));
- const desRows=(F.t=='all'||F.t=='D')&&F.sc!='done'?S.orders.filter(o=>match(o)&&!o.handed&&!o.done&&(!F.who||o.des==F.who)):[];
- const tag=k=>`<span class="tag" style="--c:${COL[k]}"><i></i><b>${ORG[k].name}</b></span>`;
- return`<div class="card"><div class="scroll"><table class="tl stack"><thead><tr><th>상태</th><th>작업</th><th>팀 · 파트</th><th>담당</th><th>주문</th><th>납기</th></tr></thead><tbody>
- ${desRows.map(o=>`<tr><td data-l="상태"><span class="pill sd">${STAGES[o.ds]}</span></td><td data-l="작업">원고 · 시안 제작</td><td data-l="팀 · 파트"><span>${tag('D')} 원고·시안</span></td><td data-l="담당">${esc(o.des)}</td><td data-l="주문"><a href="#flow" data-open="${esc(o.id)}">${esc(o.cli)}</a></td><td data-l="납기">${dueTag(o)}</td></tr>`).join('')}
- ${rows.map(({o,t,p})=>`<tr><td data-l="상태">${stSeg(o,t)}</td><td data-l="작업">${esc(t.work)}</td><td data-l="팀 · 파트"><span>${tag(p.team)} ${p.name}</span></td><td data-l="담당">${esc(t.who)}</td><td data-l="주문"><a href="#flow" data-open="${esc(o.id)}">${esc(o.cli)}</a></td><td data-l="납기">${dueTag(o)}</td></tr>`).join('')}
- </tbody></table></div>${rows.length+desRows.length?'':'<p class="empty">해당하는 작업이 없습니다.</p>'}</div><div class="legend">진행 중인 작업이 맨 위에 옵니다. 상태 버튼으로 바로 바꿀 수 있습니다.</div>`}
+/* 간판팀 · 출력팀 작업함 */
+function teamView(k){
+ const L=live().filter(o=>o.handed),load=loadMap(),c=COL[k];
+ const inbox=L.filter(o=>o.tasks.some(t=>team(t)==k&&!t.who)).sort((a,b)=>a.due.localeCompare(b.due));
+ const all=L.flatMap(o=>o.tasks.filter(t=>team(t)==k&&t.who).map(t=>({o,t})));
+ const mf=F.tm[k],shown=mf?all.filter(x=>x.t.who==mf):all;
+ const members=ORG[k].parts.flatMap(p=>p.m);
+ const unN=inbox.reduce((a,o)=>a+o.tasks.filter(t=>team(t)==k&&!t.who).length,0);
+ const ib=o=>{const ts=o.tasks.filter(t=>team(t)==k),as=ts.filter(t=>t.who).length;
+  return`<article class="ib" style="--c:${c}"><header data-open="${esc(o.id)}"><div class="oline"><span class="oid">${esc(o.id)}</span>${dueTag(o)}${typeTag(o)}</div><h3>${esc(o.cli)}</h3><div class="tit">${esc(o.tit)} · 디자인 ${esc(o.des)}</div>${o.note?.[k]?`<div class="from"><b>디자인팀 전달사항</b>${esc(o.note[k])}</div>`:''}</header>
+  ${ts.map(t=>{const p=PART[t.part];return`<div class="tline${t.who?' ok':''}"><div class="tl-h"><b>${p.name}</b><input data-tw="${esc(o.id)}|${t.id}" value="${esc(t.work)}" aria-label="작업 내용"><button class="del" data-trm="${esc(o.id)}|${t.id}" aria-label="파트 삭제">✕</button></div><div class="chips">${p.m.map(m=>`<button class="mchip${t.who==m?' on':''}" data-as="${esc(o.id)}|${t.id}|${m}" aria-pressed="${t.who==m}">${av(m,k)}${m}<small>${load[m]||0}건</small></button>`).join('')}</div></div>`}).join('')}
+  <footer><select data-addp="${esc(o.id)}" aria-label="파트 추가"><option value="">+ 파트 추가</option>${ORG[k].parts.map(p=>`<option value="${p.id}">${p.name}</option>`).join('')}</select><span class="sp"></span><span class="cnt">${as} / ${ts.length} 배정</span><button class="btn sm pri" data-auto="${esc(o.id)}|${k}">자동 배정</button></footer></article>`};
+ const kc=({o,t})=>{const p=PART[t.part],key=`${esc(o.id)}|${t.id}`;
+  return`<div class="kc" style="--sc:var(--${['w','r','g'][t.st]})"><div class="kc-t">${esc(t.work)}</div><div class="kc-m">${p.name} · <a href="#" data-open="${esc(o.id)}">${esc(o.cli)}</a></div><div class="kc-f">${av(t.who,k)}<b>${esc(t.who)}</b><span class="sp"></span>${dueTag(o)}</div>
+  <div class="kc-a">${t.st==0?`<button class="btn sm st" data-set="${key}|1">작업 시작</button>`:t.st==1?`<button class="btn sm go" data-set="${key}|2">완료 처리</button><button class="btn sm" data-set="${key}|0">대기로</button>`:`<button class="btn sm" data-set="${key}|1">진행으로</button>`}<select class="sel" data-asg="${key}" aria-label="담당 변경">${p.m.map(m=>`<option${m==t.who?' selected':''}>${m}</option>`).join('')}<option value="">미배정으로</option></select></div></div>`};
+ return`<div class="thead" style="--c:${c}"><div><h2><i></i>${ORG[k].name} 작업함</h2><p>디자인팀에서 의뢰가 오면 파트별로 담당자 이름을 눌러 배정하세요. 자동 배정은 일이 적은 사람에게 먼저 넘깁니다.</p></div><span class="sp"></span>${unN?`<button class="btn pri" data-autoall="${k}">배정 대기 ${unN}건 모두 자동 배정</button>`:''}</div>
+ <div class="sec-h" style="--c:${c}">배정 대기 <b>${inbox.length}</b><small>주문 ${inbox.length}건 · 미배정 파트 ${unN}개</small></div>
+ ${inbox.length?`<div class="ibgrid">${inbox.map(ib).join('')}</div>`:'<div class="card"><p class="empty">새로 들어온 의뢰가 없습니다. 모두 배정됐어요.</p></div>'}
+ <div class="sec-h" style="--c:${c}">작업 현황 <b>${all.filter(x=>x.t.st<2).length}</b><small>담당자를 눌러 개인별로 보기</small></div>
+ <div class="mf"><button class="mchip${!mf?' on':''}" data-tmf="${k}|" style="--c:${c};padding-left:12px">전체<small>${all.filter(x=>x.t.st<2).length}건</small></button>${members.map(m=>`<button class="mchip${mf==m?' on':''}" data-tmf="${k}|${m}" style="--c:${c}">${av(m,k)}${m}<small>${load[m]||0}건</small></button>`).join('')}</div>
+ <div class="kb">${[0,1,2].map(st=>{const xs=shown.filter(x=>x.t.st==st).sort((a,b)=>a.o.due.localeCompare(b.o.due));return`<section class="kcol"><h4>${pill(st)}<b>${xs.length}</b></h4>${xs.map(kc).join('')||'<p class="kempty">없음</p>'}</section>`}).join('')}</div>`}
 
+/* 조직 */
 function orgView(){
- const act={},que={};for(const o of S.orders)if(!o.done){if(!o.handed)act[o.des]=(act[o.des]||0)+1;for(const t of o.tasks){if(t.st==1)act[t.who]=(act[t.who]||0)+1;if(t.st==0)que[t.who]=(que[t.who]||0)+1}}
- const tot=m=>(act[m]||0)+(que[m]||0);const mx=Math.max(3,...Object.values(PART).flatMap(p=>p.m.map(tot)));
- return`<div class="orgtop"><div>우성디지탈 · 대표 · 생산관리</div></div><div class="orgline"></div><div class="org">${Object.entries(ORG).map(([k,t])=>`<div class="team" style="--c:${COL[k]}"><h3>${t.name}</h3><small>${t.desc} · ${t.parts.reduce((a,p)=>a+p.m.length,0)}명</small>
- ${t.parts.map(p=>`<div class="pbox"><h4>${p.name}<span>열린 작업 ${p.m.reduce((a,m)=>a+tot(m),0)}건</span></h4>${p.m.map(m=>`<button class="mem" data-who="${m}"><span>${m}</span><span class="ld"><i style="width:${tot(m)/mx*100}%"></i></span><em><b class="a">진행 ${act[m]||0}</b><b class="q">대기 ${que[m]||0}</b></em></button>`).join('')}</div>`).join('')}</div>`).join('')}</div>
- <div class="legend">담당자를 누르면 그 사람의 작업 목록으로 이동합니다.</div>`}
+ const a={},q={};for(const o of live()){if(!o.handed)a[o.des]=(a[o.des]||0)+1;for(const t of o.tasks)if(t.who){if(t.st==1)a[t.who]=(a[t.who]||0)+1;if(t.st==0)q[t.who]=(q[t.who]||0)+1}}
+ const tot=m=>(a[m]||0)+(q[m]||0);const mx=Math.max(3,...Object.values(PART).flatMap(p=>p.m.map(tot)));
+ return`<div class="orgtop"><div>우성디지탈 · 대표 · 생산관리</div></div><div class="orgline"></div><div class="org">${Object.entries(ORG).map(([k,t])=>`<div class="team" style="--c:${COL[k]}"><h3>${t.name}</h3><small>${t.desc} · ${t.parts.reduce((s,p)=>s+p.m.length,0)}명</small>
+ ${t.parts.map(p=>`<div class="pbox"><h4>${p.name}<span>열린 작업 ${p.m.reduce((s,m)=>s+tot(m),0)}건</span></h4>${p.m.map(m=>`<button class="mem" data-who="${k}|${m}"><span>${m}</span><span class="ld"><i style="width:${tot(m)/mx*100}%"></i></span><em><b class="a">진행 ${a[m]||0}</b><b class="q">대기 ${q[m]||0}</b></em></button>`).join('')}</div>`).join('')}</div>`).join('')}</div>
+ <div class="legend">담당자를 누르면 그 팀 작업함에서 개인 작업만 보여 줍니다.</div>`}
 
+/* 상세 서랍 */
 function drawer(){
  const o=ord(openId),dr=$('dr');if(!o){dr.classList.remove('open');$('scrim').classList.remove('on');return}
- const s=stage(o);
- const opts=(arr,v)=>arr.map(m=>`<option${m==v?' selected':''}>${esc(m)}</option>`).join('');
- const lane=k=>{const parts=ORG[k].parts.filter(p=>o.tasks.some(t=>t.part==p.id)),ts=o.tasks.filter(t=>PART[t.part].team==k);
-  return`<div class="node" style="--c:${COL[k]}"><h3>${ORG[k].name}${ts.length?`<small>${ts.filter(t=>t.st==2).length}/${ts.length} 완료</small>`:''}</h3>${parts.length?parts.map(p=>`<div class="part"><b>${p.name}</b>${o.tasks.filter(t=>t.part==p.id).map(t=>`<div class="tc" style="--sc:var(--${['w','r','g'][t.st]})"><p>${esc(t.work)}</p><div class="row"><select class="sel" data-asg="${t.id}" aria-label="담당자">${opts(p.m,t.who)}</select>${stSeg(o,t)}<button class="del" data-rm="${t.id}" aria-label="작업 삭제">✕</button></div></div>`).join('')}</div>`).join(''):`<p class="lanenone">${o.handed?'배정된 작업 없음':'원고 확정 후 분배됩니다'}</p>`}
-  ${o.handed&&!o.done?`<button class="btn sm" data-dist="${k}" style="margin-top:6px;width:100%">+ ${ORG[k].name} 작업 추가</button>`:''}</div>`};
- const dAct=o.handed?pill(2,'원고 확정 · 분배 완료'):o.ds==0?`<button class="btn sm pri" data-ds="1">원고 제작 시작</button>`:o.ds==1?`<button class="btn sm pri" data-ds="2">시안 컨펌 요청</button>`:`<button class="btn sm pri" data-dist="all">원고 확정 → 분배</button>`;
- dr.innerHTML=`<div class="drh"><button class="x" id="close" aria-label="닫기">×</button><div class="oline"><span class="oid">${esc(o.id)}</span>${dueTag(o)}</div><h2>${esc(o.cli)}</h2><div class="tit">${esc(o.tit)}</div>
- <div class="steps">${STAGES.map((n,i)=>`<div class="${i<s||o.done?'done':i==s?'now':''}">${n}</div>`).join('')}</div></div>
+ const s=stage(o),id=esc(o.id);
+ const lane=k=>{const parts=ORG[k].parts.filter(p=>o.tasks.some(t=>t.part==p.id)),ts=o.tasks.filter(t=>team(t)==k),un=ts.filter(t=>!t.who).length;
+  return`<div class="node" style="--c:${COL[k]}"><h3>${ORG[k].name}${ts.length?`<small>${un?`배정 대기 ${un}`:`${ts.filter(t=>t.st==2).length}/${ts.length} 완료`}</small>`:''}</h3>${o.note?.[k]?`<div class="from" style="margin:0 0 6px"><b>디자인팀 전달사항</b>${esc(o.note[k])}</div>`:''}${parts.length?parts.map(p=>`<div class="part"><b>${p.name}</b>${o.tasks.filter(t=>t.part==p.id).map(t=>`<div class="tc" style="--sc:var(--${t.who?['w','r','g'][t.st]:'nvT'})"><p>${esc(t.work)}</p><div class="row"><select class="sel" data-asg="${id}|${t.id}" aria-label="담당자"><option value="">미배정</option>${p.m.map(m=>`<option${m==t.who?' selected':''}>${m}</option>`).join('')}</select>${t.who?`<div class="st3" role="group" aria-label="상태">${ST.map((n,i)=>`<button type="button" class="s${i}${t.st==i?' on':''}" data-set="${id}|${t.id}|${i}">${n}</button>`).join('')}</div>`:unPill}</div></div>`).join('')}</div>`).join(''):`<p class="lanenone">${o.handed?'의뢰하지 않은 팀':'원고 확정 후 의뢰됩니다'}</p>`}
+  ${ts.length&&!o.done?`<a class="btn sm" href="#${HASH[k]}" data-go style="margin-top:6px;width:100%">${ORG[k].name} 작업함에서 배정 · 관리 →</a>`:''}</div>`};
+ const dAct=o.handed?`${pill(2,'제작 의뢰 완료')}${typeTag(o)}`:o.ds==0?`<button class="btn sm pri" data-ds="${id}|1">원고 제작 시작</button>`:o.ds==1?`<button class="btn sm pri" data-ds="${id}|2">시안 컨펌 요청</button>`:`<button class="btn sm pri" data-req="${id}">원고 확정 · 제작 의뢰</button>`;
+ dr.innerHTML=`<div class="drh"><button class="x" id="close" aria-label="닫기">×</button><div class="oline"><span class="oid">${id}</span>${dueTag(o)}</div><h2>${esc(o.cli)}</h2><div class="tit">${esc(o.tit)}</div>
+ <div class="steps" style="grid-template-columns:repeat(7,minmax(0,1fr))">${STAGES.map((n,i)=>`<div class="${i<s||o.done?'done':i==s?'now':''}">${n}</div>`).join('')}</div></div>
  <div class="drb">
- <div class="node" style="--c:var(--d)"><h3>디자인팀 · 원고 제작<small>${o.handed?'완료':STAGES[o.ds]}</small></h3><div class="row"><select class="sel" id="desSel" aria-label="디자인 담당" ${o.handed?'disabled':''}>${opts(ORG.D.parts[0].m,o.des)}</select>${dAct}${!o.handed&&o.ds>0?`<button class="btn sm" data-ds="${o.ds-1}">이전 단계</button>`:''}</div></div>
+ <div class="node" style="--c:var(--d)"><h3>디자인팀 · 원고<small>${esc(o.des)}</small></h3><div class="row">${dAct}${!o.handed&&o.ds>0?`<button class="btn sm" data-ds="${id}|${o.ds-1}">이전 단계</button>`:''}</div></div>
  <div class="split" aria-hidden="true"></div>
  <div class="lanes">${lane('S')}${lane('P')}</div>
  <div class="merge" aria-hidden="true"></div>
- <div class="node" style="--c:var(--g)"><h3>검수 · 출고 / 시공</h3><div class="row">${o.done?`${pill(2,'완료된 주문')}<button class="btn sm" id="reopen">다시 열기</button>`:s==4?`${pill(2,'모든 파트 작업 완료')}<button class="btn sm pri" id="finish">검수 완료 · 출고 처리</button>`:o.handed?pill(1,`${o.tasks.filter(t=>t.st<2).length}개 작업 남음`):pill(0,'제작 전')}</div></div>
+ <div class="node" style="--c:var(--g)"><h3>검수 · 출고 / 시공</h3><div class="row">${o.done?`${pill(2,'완료된 주문')}<button class="btn sm" id="reopen">다시 열기</button>`:s==5?`${pill(2,'모든 파트 작업 완료')}<button class="btn sm pri" id="finish">검수 완료 · 출고 처리</button>`:s==3?unPill.replace('미배정','팀 배정 대기'):o.handed?pill(1,`${o.tasks.filter(t=>t.st<2).length}개 작업 남음`):pill(0,'제작 전')}</div></div>
  <div class="sec"><h4>메모</h4><textarea id="memo" placeholder="고객 요청, 실측 정보, 설치 일정 등">${esc(o.memo)}</textarea></div>
  <div class="foot"><button class="btn sm ghost" id="rmOrder">주문 삭제</button></div></div>`;
  dr.classList.add('open');$('scrim').classList.add('on')}
 
-function scope(view){
- const sc=$('scope');sc.hidden=view=='org';if(view=='org')return;
- let c;if(view=='tasks'){const all=S.orders.flatMap(o=>o.tasks);c={live:all.filter(t=>t.st<2).length,done:all.filter(t=>t.st==2).length};c.all=all.length}
- else c={live:S.orders.filter(o=>!o.done).length,done:S.orders.filter(o=>o.done).length,all:S.orders.length};
- const L=view=='tasks'?{live:'진행 중 작업',done:'완료된 작업',all:'전체 작업'}:{live:'진행 중 주문',done:'완료된 주문',all:'전체 주문'};
- const C={live:['var(--r)','var(--rB)'],done:['var(--g)','var(--gB)'],all:['var(--nvT)','var(--nvS)']};
- sc.innerHTML=['live','done','all'].map(k=>`<button role="tab" aria-selected="${F.sc==k}" class="${F.sc==k?'on':''}" data-sc="${k}" style="--c:${C[k][0]};--cb:${C[k][1]}">${L[k]}<b>${c[k]}</b></button>`).join('')}
+function scope(){
+ const c={live:S.orders.filter(o=>!o.done).length,done:S.orders.filter(o=>o.done).length,all:S.orders.length};
+ const L={live:'진행 중 주문',done:'완료된 주문',all:'전체 주문'},C={live:['var(--r)','var(--rB)'],done:['var(--g)','var(--gB)'],all:['var(--nvT)','var(--nvS)']};
+ $('scope').innerHTML=['live','done','all'].map(k=>`<button role="tab" aria-selected="${F.sc==k}" class="${F.sc==k?'on':''}" data-sc="${k}" style="--c:${C[k][0]};--cb:${C[k][1]}">${L[k]}<b>${c[k]}</b></button>`).join('')}
+let lastView='';
 function render(){
  kpis();
- const v=(location.hash||'#flow').slice(1);const view=['flow','tasks','org'].includes(v)?v:'flow';
+ const v=(location.hash||'#flow').slice(1),view=['flow','design','sign','print','org'].includes(v)?v:'flow';
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+view));
- document.querySelectorAll('#teamSeg button').forEach(c=>c.classList.toggle('on',c.dataset.t==F.t));
- $('who').innerHTML='<option value="">담당자 전체</option>'+Object.entries(ORG).map(([k,t])=>`<optgroup label="${t.name}">${t.parts.flatMap(p=>p.m).map(m=>`<option${m==F.who?' selected':''}>${m}</option>`).join('')}</optgroup>`).join('');
- scope(view);
- $('view').innerHTML=view=='tasks'?tasksView():view=='org'?orgView():flowView();
- $('undo').disabled=!hist.length;
+ const isFlow=view=='flow';$('fbar').hidden=!isFlow;$('scope').hidden=!isFlow;
+ if(isFlow){scope();document.querySelectorAll('#teamSeg button').forEach(c=>c.classList.toggle('on',c.dataset.t==F.t));
+  $('who').innerHTML='<option value="">담당자 전체</option>'+Object.entries(ORG).map(([k,t])=>`<optgroup label="${t.name}">${t.parts.flatMap(p=>p.m).map(m=>`<option${m==F.who?' selected':''}>${m}</option>`).join('')}</optgroup>`).join('');
+  $('undo').disabled=!hist.length}
+ const y=scrollY;
+ $('view').innerHTML=view=='design'?designView():view=='sign'?teamView('S'):view=='print'?teamView('P'):view=='org'?orgView():flowView();
+ if(view==lastView)scrollTo(0,y);lastView=view;
  drawer()}
 
-/* distribution dialog */
-let distFor=null;
-function rowHTML(pid,work,who){
- const p=PART[pid||'p1'];
- return`<div class="dist"><select class="dp" aria-label="파트">${PROD.map(k=>`<optgroup label="${ORG[k].name}">${ORG[k].parts.map(x=>`<option value="${x.id}"${x.id==p.id?' selected':''}>${x.name}</option>`).join('')}</optgroup>`).join('')}</select><input class="dw" placeholder="작업 내용 (규격·수량)" value="${esc(work||'')}"><select class="dm" aria-label="담당자">${p.m.map(m=>`<option${m==who?' selected':''}>${m}</option>`).join('')}</select><button type="button" class="del" aria-label="줄 삭제">✕</button></div>`}
-function openDist(o,team){
- distFor=o.id;$('distSub').textContent=`${o.id} · ${o.cli} — ${o.tit}`;
- $('presets').innerHTML='<span>빠른 구성</span>'+PRESETS.map((p,i)=>`<button type="button" class="pre" data-pre="${i}">${p.n}</button>`).join('');
- const first=team=='S'?'s1':'p1';$('distRows').innerHTML=rowHTML(first,'',PART[first].m[0]);
- $('dlgDist').showModal()}
+/* 제작 의뢰 */
+let R={id:null,type:'',teams:new Set(),note:{S:'',P:''}};
+function reqRender(){
+ $('types').innerHTML=TYPES.map(t=>`<button type="button" class="${R.type==t.id?'on':''}" data-type="${t.id}"><b>${t.n}</b><span>${t.d}</span></button>`).join('');
+ $('tsel').innerHTML=PROD.map(k=>{const on=R.teams.has(k);return`<label class="tcard${on?' on':''}" style="--c:${COL[k]}"><div><input type="checkbox" data-team="${k}"${on?' checked':''}>${ORG[k].name}</div><ul>${tmpl(R.type,k).map(([p,w])=>`<li>${PART[p].name} — ${esc(w)}</li>`).join('')}</ul><textarea data-note="${k}" placeholder="${ORG[k].name}에 전달할 규격 · 수량 · 특이사항">${esc(R.note[k])}</textarea></label>`}).join('');
+ $('reqOk').disabled=!R.type||!R.teams.size}
+function openReq(o){R={id:o.id,type:o.type||'',teams:new Set(o.type?PROD.filter(k=>TY(o.type)[k]):[]),note:{S:o.note?.S||'',P:o.note?.P||''}};
+ $('reqSub').textContent=`${o.id} · ${o.cli} — ${o.tit}`;reqRender();$('dlgReq').showModal()}
+$('types').addEventListener('click',e=>{const b=e.target.closest('[data-type]');if(!b)return;R.type=b.dataset.type;const t=TY(R.type);if(t.S||t.P)R.teams=new Set(PROD.filter(k=>t[k]));reqRender()});
+$('tsel').addEventListener('change',e=>{const k=e.target.dataset.team;if(k){e.target.checked?R.teams.add(k):R.teams.delete(k);reqRender()}});
+$('tsel').addEventListener('input',e=>{const k=e.target.dataset.note;if(k)R.note[k]=e.target.value});
+$('fReq').addEventListener('submit',e=>{if(e.submitter?.value!='ok')return;const o=ord(R.id);if(!R.type||!R.teams.size){e.preventDefault();return}
+ const ks=PROD.filter(k=>R.teams.has(k));
+ act(`${o.cli}: ${TY(R.type).n} 제작 의뢰 → ${ks.map(k=>ORG[k].name).join(' · ')}`,()=>{o.type=R.type;o.note={};ks.forEach(k=>{o.note[k]=R.note[k].trim();tmpl(R.type,k).forEach(([p,w])=>o.tasks.push(T(p,w)))});o.ds=2;o.handed=true})});
 
-/* events */
+/* 공통 동작 */
 function setSt(k){const[oid,tid,n]=k.split('|'),o=ord(oid),t=o.tasks.find(x=>x.id==tid);if(t.st==+n)return;act(`${t.who} · ${t.work} → ${ST[n]}`,()=>{t.st=+n})}
-$('view').addEventListener('click',e=>{
- const st=e.target.closest('[data-set]');if(st){e.stopPropagation();return setSt(st.dataset.set)}
- const op=e.target.closest('[data-open]');if(op){e.preventDefault();openId=op.dataset.open;location.hash='#flow';render();return}
- const tr=e.target.closest('tr[data-o]');if(tr){openId=tr.dataset.o;drawer();return}
- const m=e.target.closest('[data-who]');if(m){F.who=m.dataset.who;F.t='all';location.hash='#tasks'}});
+function autoAssign(o,k){const L=loadMap();let n=0;for(const t of o.tasks)if(team(t)==k&&!t.who){const m=PART[t.part].m.slice().sort((a,b)=>(L[a]||0)-(L[b]||0))[0];t.who=m;L[m]=(L[m]||0)+1;n++}return n}
 const closeDr=()=>{openId=null;drawer()};
-$('scrim').onclick=closeDr;
-$('dr').addEventListener('click',e=>{
- const o=ord(openId);if(!o)return;const g=e.target;
- if(g.closest('#close'))return closeDr();
- const st=g.closest('[data-set]');if(st)return setSt(st.dataset.set);
- const ds=g.closest('[data-ds]');if(ds)return act(`${o.cli}: ${STAGES[+ds.dataset.ds]}`,()=>{o.ds=+ds.dataset.ds});
- const di=g.closest('[data-dist]');if(di)return openDist(o,di.dataset.dist);
- const rm=g.closest('[data-rm]');if(rm)return act('작업을 삭제했습니다',()=>{o.tasks=o.tasks.filter(t=>t.id!=rm.dataset.rm)});
+document.addEventListener('click',e=>{
+ const g=e.target;let b;
+ if(g.closest('dialog'))return;
+ if(b=g.closest('[data-set]'))return setSt(b.dataset.set);
+ if(b=g.closest('[data-as]')){const[oid,tid,m]=b.dataset.as.split('|'),o=ord(oid),t=o.tasks.find(x=>x.id==tid),k=team(t);const nm=t.who==m?'':m;
+  return act(nm?`${PART[t.part].name} → ${m} 배정`:'배정을 취소했습니다',()=>{t.who=nm;t.st=0;if(nm&&!o.tasks.some(x=>team(x)==k&&!x.who))setTimeout(()=>toast(`${o.cli} ${ORG[k].name} 배정 완료 → 작업 현황으로 이동`),900)})}
+ if(b=g.closest('[data-auto]')){const[oid,k]=b.dataset.auto.split('|'),o=ord(oid);return act(`${o.cli} 자동 배정 완료`,()=>autoAssign(o,k))}
+ if(b=g.closest('[data-autoall]')){const k=b.dataset.autoall;let n=0;return act('',()=>{for(const o of live().filter(o=>o.handed))n+=autoAssign(o,k);setTimeout(()=>toast(`${ORG[k].name} ${n}개 파트 자동 배정 완료`),0)})}
+ if(b=g.closest('[data-trm]')){const[oid,tid]=b.dataset.trm.split('|'),o=ord(oid);return act('파트를 뺐습니다',()=>{o.tasks=o.tasks.filter(t=>t.id!=tid)})}
+ if(b=g.closest('[data-tmf]')){const[k,m]=b.dataset.tmf.split('|');F.tm[k]=m;return render()}
+ if(b=g.closest('[data-who]')){const[k,m]=b.dataset.who.split('|');if(k=='D'){location.hash='#design';return}F.tm[k]=m;location.hash='#'+HASH[k];return}
+ if(b=g.closest('[data-ds]')){const[oid,n]=b.dataset.ds.split('|'),o=ord(oid);return act(`${o.cli}: ${STAGES[+n]}`,()=>{o.ds=+n})}
+ if(b=g.closest('[data-req]'))return openReq(ord(b.dataset.req));
+ if(b=g.closest('[data-sc]')){F.sc=b.dataset.sc;openId=null;return render()}
+ if(b=g.closest('[data-go]')){openId=null;return}
+ if(b=g.closest('[data-open]')){e.preventDefault();openId=b.dataset.open;return drawer()}
+ if(b=g.closest('tr[data-o]')){openId=b.dataset.o;return drawer()}
+ if(g.closest('#close')||g.id=='scrim')return closeDr();
+ const o=ord(openId);if(!o)return;
  if(g.closest('#finish'))return act(`${o.cli} 출고 처리 완료`,()=>{o.done=true});
  if(g.closest('#reopen'))return act(`${o.cli} 다시 열림`,()=>{o.done=false});
- const ro=g.closest('#rmOrder');if(ro){if(ro.dataset.sure)return act(`${o.id} 삭제됨`,()=>{S.orders=S.orders.filter(x=>x!=o);openId=null});ro.dataset.sure=1;ro.textContent='한 번 더 누르면 삭제됩니다'}});
-$('dr').addEventListener('change',e=>{const o=ord(openId),g=e.target;
- if(g.dataset.asg){const t=o.tasks.find(x=>x.id==g.dataset.asg);act(`${t.work} → ${g.value} 배정`,()=>{t.who=g.value})}
- if(g.id=='desSel')act(`디자인 담당 → ${g.value}`,()=>{o.des=g.value});
- if(g.id=='memo'){o.memo=g.value;save();toast('메모 저장됨',true)}});
-$('distRows').addEventListener('change',e=>{if(e.target.classList.contains('dp')){const r=e.target.closest('.dist'),p=PART[e.target.value];r.querySelector('.dm').innerHTML=p.m.map(m=>`<option>${m}</option>`).join('')}});
-$('distRows').addEventListener('click',e=>{if(e.target.classList.contains('del'))e.target.closest('.dist').remove()});
-$('addRow').onclick=()=>$('distRows').insertAdjacentHTML('beforeend',rowHTML('p1','',PART.p1.m[0]));
-$('presets').addEventListener('click',e=>{const b=e.target.closest('[data-pre]');if(!b)return;
- $('distRows').querySelectorAll('.dist').forEach(r=>{if(!r.querySelector('.dw').value.trim())r.remove()});
- $('distRows').insertAdjacentHTML('beforeend',PRESETS[b.dataset.pre].r.map(([p,w])=>rowHTML(p,w,PART[p].m[0])).join(''))});
-$('fDist').addEventListener('submit',e=>{
- if(e.submitter?.value!='ok')return;const o=ord(distFor);
- const rows=[...$('distRows').querySelectorAll('.dist')].map(r=>({part:r.querySelector('.dp').value,work:r.querySelector('.dw').value.trim(),who:r.querySelector('.dm').value})).filter(r=>r.work);
- if(!rows.length){e.preventDefault();toast('작업 내용을 한 줄 이상 입력하세요',true);return}
- act(`${o.cli}: ${rows.length}개 작업 분배 (${[...new Set(rows.map(r=>ORG[PART[r.part].team].name))].join(' · ')})`,()=>{o.ds=2;o.handed=true;rows.forEach(r=>o.tasks.push(T(r.part,r.work,r.who,0)))})});
+ if(b=g.closest('#rmOrder')){if(b.dataset.sure)return act(`${o.id} 삭제됨`,()=>{S.orders=S.orders.filter(x=>x!=o);openId=null});b.dataset.sure=1;b.textContent='한 번 더 누르면 삭제됩니다'}});
+document.addEventListener('change',e=>{const g=e.target;if(g.closest('dialog'))return;
+ if(g.dataset.asg!=null){const[oid,tid]=g.dataset.asg.split('|'),t=ord(oid).tasks.find(x=>x.id==tid);return act(g.value?`${t.work} → ${g.value}`:`${t.work} 미배정으로`,()=>{t.who=g.value;if(!g.value)t.st=0})}
+ if(g.dataset.tw){const[oid,tid]=g.dataset.tw.split('|'),t=ord(oid).tasks.find(x=>x.id==tid);return act('작업 내용 수정',()=>{t.work=g.value.trim()||PART[t.part].name})}
+ if(g.dataset.addp!=null&&g.value){const o=ord(g.dataset.addp),p=g.value;return act(`${PART[p].name} 파트 추가`,()=>{o.tasks.push(T(p,PART[p].name))})}
+ if(g.dataset.des){const o=ord(g.dataset.des);return act(`디자인 담당 → ${g.value}`,()=>{o.des=g.value})}
+ if(g.id=='memo'){const o=ord(openId);o.memo=g.value;save();toast('메모 저장됨',true)}});
 $('newBtn').onclick=()=>{$('fNew').reset();$('nDes').innerHTML=ORG.D.parts[0].m.map(m=>`<option>${m}</option>`).join('');$('nDue').value=plus(5);$('dlgNew').showModal()};
 $('fNew').addEventListener('submit',e=>{if(e.submitter?.value!='ok')return;
  const d=today(),base='SO-'+pad(d.getMonth()+1)+pad(d.getDate());let n=1;while(ord(base+(n>1?'-'+n:'')))n++;const id=base+(n>1?'-'+n:'');
- act(`${$('nCli').value} 접수 → ${$('nDes').value}`,()=>{S.orders.push({id,cli:$('nCli').value.trim(),tit:$('nTit').value.trim(),due:$('nDue').value,des:$('nDes').value,ds:0,handed:false,done:false,memo:'',tasks:[]});openId=id})});
+ act(`${$('nCli').value} 접수 → 디자인팀 ${$('nDes').value}`,()=>{S.orders.push({id,cli:$('nCli').value.trim(),tit:$('nTit').value.trim(),due:$('nDue').value,des:$('nDes').value,ds:0,handed:false,done:false,type:'',note:{},memo:'',tasks:[]});openId=id})});
 $('q').addEventListener('input',e=>{F.q=e.target.value;render()});
 document.querySelectorAll('#teamSeg button').forEach(c=>c.onclick=()=>{F.t=c.dataset.t;render()});
 $('who').onchange=e=>{F.who=e.target.value;render()};
-$('scope').addEventListener('click',e=>{const b=e.target.closest('[data-sc]');if(b){F.sc=b.dataset.sc;openId=null;render()}});
 $('undo').onclick=undo;$('tundo').onclick=undo;
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&openId&&!document.querySelector('dialog[open]'))closeDr()});
-window.addEventListener('hashchange',render);
+window.addEventListener('hashchange',()=>{openId=null;render()});
 render();
 }
 </script>
